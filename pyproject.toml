@@ -5,7 +5,7 @@ description = "查询《以撒的结合》中文 wiki 的 NoneBot2 插件（道�
 readme = "README.md"
 requires-python = ">=3.9"
 authors = [
-    { name = "ns", email = "102937666+NSQX13579@users.noreply.github.com" },
+    { name = "ns", email = "102937666+lysvien@users.noreply.github.com" },
 ]
 keywords = ["nonebot", "nonebot2", "isaac", "wiki"]
 classifiers = [
